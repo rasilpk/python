@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rasil & Shamna ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            color: white;
+            text-align: center;
+        }
+        header {
+            padding: 80px 20px;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-weight: 300;
+        }
+        section {
+            padding: 60px 20px;
+            background: rgba(255, 255, 255, 0.15);
+            margin: 20px;
+            border-radius: 20px;
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+        .heart {
+            font-size: 4em;
+            animation: beat 1.2s infinite;
+        }
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+        }
+
+        /* Gallery styles */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 3px solid rgba(255,255,255,0.6);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            padding: 20px;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Rasil ❤️ Shamna</h1>
+    <h2>A Love Written in the Stars</h2>
+    <div class="heart">💖</div>
+</header>
+
+<section>
+    <h2>Our Story</h2>
+    <p>
+        Rasil and Shamna’s love is a beautiful journey filled with smiles,
+        trust, and endless care. Every moment together becomes a memory
+        worth cherishing.
+    </p>
+</section>
+
+<section>
+    <h2>Our Beautiful Moments 📸</h2>
+    <p>Some captured memories that tell their love story.</p>
+
+    <div class="gallery">
+        <img src="c:\Users\PC\Downloads\WhatsApp Image 2026-01-08 at 2.43.41 AM.jpeg" alt="Rasil">
+        <img src="c:\Users\PC\Downloads\WhatsApp Image 2026-01-07 at 1.18.48 AM (1).jpeg" alt="Shamna">
+        <img src="https://img.freepik.com/premium-vector/vector-cute-wedding-couple-cartoon-style_705652-600.jpg?w=2000" alt="Love moment">
+    </div>
+</section>
+
+<section>
+    <h2>Forever & Always</h2>
+    <p>
+        True love grows stronger with time.  
+        May Rasil and Shamna’s bond remain pure, strong, and endless. 💕
+    </p>
+</section>
+
+<footer>
+    Made with ❤️ for Rasil & Shamna
+</footer>
+<section>
+    <h2>Love Game 💘</h2>
+    <p>Click the heart to grow the love between Rasil & Shamna!</p>
+
+    <div id="game">
+        <div id="heartBtn">❤️</div>
+        <p>Love Score: <span id="score">0</span></p>
+        <p id="message"></p>
+    </div>
+</section>
+
+<style>
+    #game {
+        margin-top: 30px;
+    }
+    #heartBtn {
+        font-size: 5em;
+        cursor: pointer;
+        transition: transform 0.2s;
+    }
+    #heartBtn:hover {
+        transform: scale(1.3);
+    }
+    #message {
+        margin-top: 15px;
+        font-size: 1.1em;
+        font-style: italic;
+    }
+</style>
+
+<script>
+    let score = 0;
+    const scoreDisplay = document.getElementById("score");
+    const message = document.getElementById("message");
+    const heartBtn = document.getElementById("heartBtn");
+
+    const messages = [
+        "Love is growing 💕",
+        "Hearts are beating 💖",
+        "So much love here 😍",
+        "True love forever ❤️",
+        "Rasil & Shamna are soulmates 💞"
+    ];
+
+    heartBtn.addEventListener("click", () => {
+        score++;
+        scoreDisplay.textContent = score;
+
+        if (score % 5 === 0) {
+            message.textContent = messages[Math.floor(Math.random() * messages.length)];
+        }
+    });
+</script>
+
+</body>
+</html>

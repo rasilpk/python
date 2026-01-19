@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Razil Player</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f0f0f;
+            color: white;
+        }
+
+        header {
+            background: #ff0000;
+            padding: 15px;
+            text-align: center;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #202020;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            color: white;
+            padding: 15px 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        nav button:hover {
+            background: #ff0000;
+        }
+
+        .section {
+            display: none;
+            padding: 20px;
+        }
+
+        .active {
+            display: block;
+        }
+
+        video, audio, iframe {
+            width: 100%;
+            max-width: 800px;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #202020;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    🎬 Razil Player
+</header>
+
+<nav>
+    <button onclick="showSection('video')">Watch Video</button>
+    <button onclick="showSection('music')">Listen Music</button>
+    <button onclick="showSection('games')">Play Games</button>
+    <button onclick="showSection('about')">About</button>
+</nav>
+
+<!-- Video Section -->
+<div id="video" class="section active">
+    <h2>📺 Watch Video</h2>
+    <video controls>
+        <source src="sample-video.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+    <p>Add your own video by replacing <b>sample-video.mp4</b></p>
+</div>
+
+<!-- Music Section -->
+<div id="music" class="section">
+    <h2>🎵 Listen Music</h2>
+    <audio controls>
+        <source src="sample-music.mp3" type="audio/mp3">
+        Your browser does not support audio.
+    </audio>
+    <p>Add your own music by replacing <b>sample-music.mp3</b></p>
+</div>
+
+<!-- Games Section -->
+<div id="games" class="section">
+    <h2>🎮 Play Games</h2>
+    <iframe src="https://chromedino.com/" height="400"></iframe>
+    <p>You can embed any HTML5 game using iframe.</p>
+</div>
+
+<!-- About Section -->
+<div id="about" class="section">
+    <h2>👤 About Razil Player</h2>
+    <p>
+        Razil Player is a multimedia hub where users can watch videos,
+        listen to music, and play games — all in one place.
+    </p>
+    <p>
+        You can convert this into an app or website and add anything you want.
+    </p>
+</div>
+
+<footer>
+    © 2026 Razil Player | Custom HTML Media Player
+</footer>
+
+<script>
+    function showSection(sectionId) {
+        const sections = document.querySelectorAll('.section');
+        sections.forEach(section => section.classList.remove('active'));
+        document.getElementById(sectionId).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
