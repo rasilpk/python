@@ -87,18 +87,38 @@
     
 #duck 
 
-class dog:
-    def speak(self):
-        print("woof")
-class cat:
-    def speak(self):
-        print("meow")
-class human :
-    def speak(self):
-        print("hello")
-def make_it_speak(obj):
-    obj.speak()
-for creature in [dog(),cat(),human()]:
-     make_it_speak(creature)                     
+# class dog:
+#     def speak(self):
+#         print("woof")
+# class cat:
+#     def speak(self):
+#         print("meow")
+# class human :
+#     def speak(self):
+#         print("hello")
+# def make_it_speak(obj):
+#     obj.speak()
+# for creature in [dog(),cat(),human()]:
+#      make_it_speak(creature)                     
 # dog=dog()
 # print(make_it_speak(dog))
+
+
+#abstract method
+
+# from abc import ABC,abstractmethod
+# class shape(ABC):
+#     @abstractmethod
+#     def area(self):
+#         pass
+# class  rectangle(shape):
+#     def __init__(self,width,height):
+#         self.width=width
+#         self.height=height
+#     def area(self):
+#         return self.width*self.height
+# rectangle=rectangle(10,20)        
+# print(rectangle.area())
+
+
+
